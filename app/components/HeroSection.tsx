@@ -19,18 +19,18 @@ export default function HeroSection() {
           SEE OUR PORTFOLIO
         </a>
         <a className="previews" href="#portfolio" aria-label="View selected projects">
-          {[1, 2, 3].map((i) => (
+          {[3, 4, 5].map((imageNumber, index) => (
             <Image
-              key={i}
-              src={`/images/project-${i}.png`}
-              alt={`Project preview ${i}`}
+              key={imageNumber}
+              src={`/images/Rectangle%20${imageNumber}.png`}
+              alt={`Project preview ${index + 1}`}
               width={196}
               height={120}
               unoptimized
             />
           ))}
         </a>
-        <a className="scroll" href="#portfolio">
+        <a className="scroll" href="#about">
           SCROLL NOW <span className="arrow" aria-hidden="true">↓</span>
         </a>
       </div>
