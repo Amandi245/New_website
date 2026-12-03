@@ -42,7 +42,7 @@ export default function ServicesSection() {
         >
           <h2>{title.split('\n').map((line) => <span key={line}>{line}</span>)}</h2>
           <div className="service-visual">
-            <Image src={image} alt={imageAlt} fill sizes="64px" unoptimized />
+            <Image src={image} alt={imageAlt} fill sizes="(max-width: 767px) 96px, (max-width: 1024px) 80px, 64px" unoptimized />
           </div>
           <p>{description}</p>
         </button>

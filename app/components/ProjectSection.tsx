@@ -36,7 +36,7 @@ export default function ProjectSection() {
               src={`/images/Rectangle%20${image}.png`}
               alt={alt}
               fill
-              sizes="(max-width: 768px) 48vw, 600px"
+              sizes="(max-width: 767px) 90vw, (max-width: 1024px) 46vw, 600px"
               unoptimized
             />
           </div>

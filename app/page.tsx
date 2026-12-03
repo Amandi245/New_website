@@ -10,16 +10,16 @@ export default function Home(){return <main>
 <section className="about" id="about" aria-labelledby="about-heading">
   <h2 id="about-heading">
     At oxaley - we believe
-    <br />
+    <br />{' '}
     that design is not just
-    <br />
+    <br />{' '}
     about appearance but
-    <br />
+    <br />{' '}
     <span>
       also about creating -
-      <br />
+      <br />{' '}
       immersive and
-      <br />
+      <br />{' '}
       meaningful - experiences.
     </span>
   </h2>
